@@ -1,0 +1,11 @@
+# All private source files, raw photos, source resume, video, and writing samples
+/private/
+/evidence/
+*.mov
+*.mp4
+.DS_Store
+__MACOSX/
+node_modules/
+.env
+.env.*
+!.env.example
